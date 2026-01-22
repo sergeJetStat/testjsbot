@@ -1,1 +1,3 @@
-python-telegram-bot requests openai
+python-telegram-bot
+requests
+openai
